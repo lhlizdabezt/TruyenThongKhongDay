@@ -1,29 +1,16 @@
-# Reviewer-Ready English Portfolio Guide - 2026-06-02
+# Portfolio Refresh - August 29, 2026
 
-## Release Scope
+## Scope
 
-This release refreshes `lhlizdabezt/TruyenThongKhongDay` for professional portfolio review. It updates the public README, reviewer card, evidence map, contact links, FAQ, local inspection guide, topic guidance, and English release notes.
+This release corrects the public description of the repository as a two-report Wireless Communications archive rather than a source-code repository.
 
-## What Changed
+## Included
 
-- Added a complete English reviewer guide aligned with HR, seminar, and engineering review expectations.
-- Added or refreshed `assets/reviewer-card.svg` with ASCII-safe English text and no moving dotted or curved connector lines.
-- Added structured instructions for review, local inspection, professional boundaries, release usage, and FAQ handling.
-- Standardized public contact links for GitHub, LinkedIn, Facebook, Instagram, YouTube, TikTok, email, and phone.
-- Clarified that public claims are limited to repository-backed evidence.
+- Tagged source archive.
+- 28-page group assignment report.
+- 36-page fading-channel project report.
+- Checked ASCII-safe SVG visual.
 
-## Reviewer Notes
+## Boundary
 
-- Portfolio track: Wireless communications, MATLAB simulations, fading channels, equalizers, OFDM, MIMO, and BER analysis.
-- Primary stack: MATLAB, Wireless communications, Fading channels, Equalizers, OFDM, MIMO, Link budget, BER simulation.
-- Recommended topics: wireless-communications, matlab, telecommunications, ofdm, mimo, ber, fading-channels, signal-processing, equalization, monte-carlo.
-- Public language: English (United States).
-- Visual rule: no moving dotted paths, curved connector lines, or text placed behind moving line graphics.
-
-## Verification Checklist
-
-- README headings, captions, labels, and tables are in English.
-- SVG reviewer card uses ASCII-safe English text.
-- Visual evidence is linked from repository-local assets when available.
-- Release page can be used as a stable public review snapshot.
-- Repository topics and description should match the professional summary in this release.
+MATLAB results are documented in the reports, while the original scripts are not in this repository. The reports are coursework, not deployed RF-system evidence.
