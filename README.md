@@ -1,31 +1,37 @@
 # Wireless Communications Coursework Archive
 
 <p align="center">
-  <img src="assets/portfolio-motion.svg" alt="Wireless communications coursework visual" width="82%" />
+  <img src="assets/portfolio-motion.svg" alt="Wireless communications team reports on fading and link budgets" width="100%" />
 </p>
 
-This repository preserves two team reports for Wireless Communications in class `22DTV_CLC1`: an assignment report and a project report on wideband and narrowband fading-channel simulation. The public repository is a report archive; the original MATLAB scripts are not included here.
+Two team reports document the Wireless Communications course in class `22DTV_CLC1` at VNUHCM - University of Science. Both reports were submitted in December 2025.
 
-## Evidence map
+## Reports
 
 | Report | Scope | Pages |
 |---|---|---:|
-| [`BaiTapTTKD_Nhom1_22DTV_CLC1.pdf`](BaiTap/BaiTapTTKD_Nhom1_22DTV_CLC1.pdf) | Group assignment for Wireless Communications. | 28 |
-| [`DoAnTTKD_Nhom1_22DTV_CLC1.pdf`](DoAn/DoAnTTKD_Nhom1_22DTV_CLC1.pdf) | Group project: wideband and narrowband fading-channel simulation. | 36 |
+| [Wireless Communications assignment](BaiTap/BaiTapTTKD_Nhom1_22DTV_CLC1.pdf) | Worked problems in link budgets, equalization, OFDM, and MIMO. | 28 |
+| [Wideband and narrowband fading project](DoAn/DoAnTTKD_Nhom1_22DTV_CLC1.pdf) | Flat and frequency-selective channel simulations with multipath and spectrum analysis. | 36 |
 
-The reports discuss course topics including fading-channel analysis, equalization, OFDM, MIMO, link budgets, and BER evaluation. Any MATLAB results are documented inside the reports; this repository does not represent a deployable radio, modem, or RF test platform.
+## Channel response figures
 
-## How to review
+![MATLAB Channel Visualization plot of a single-tap impulse response and flat frequency response](assets/report/flat-fading-channel-response.png)
 
-1. Start with the project report for its stated channel model, assumptions, and result interpretation.
-2. Use the assignment report to review the corresponding derivations and worked coursework context.
-3. Check equations, SNR definitions, channel assumptions, and plot captions against the course brief before reusing a result.
-4. Cite the report and course context rather than presenting the work as independent production validation.
+*Figure 3 from the project report, PDF page 14.* The single resolvable tap produces a frequency response with near-constant magnitude over the plotted band.
 
-## Release
+![MATLAB Channel Visualization plot of a multipath impulse response and frequency-selective response](assets/report/frequency-selective-channel-response.png)
 
-The [2026 portfolio refresh](https://github.com/lhlizdabezt/TruyenThongKhongDay/releases/tag/portfolio-refresh-2026-08-29) includes both reports, the tagged source archive, and the checked visual asset. See [`RELEASE_NOTES.md`](RELEASE_NOTES.md).
+*Figure 4 from the project report, PDF page 17.* The resolved multipath components produce frequency-dependent gain and deep nulls in the response.
 
-## Profile and contact
+## Review the results
 
-[GitHub](https://github.com/lhlizdabezt) · [LinkedIn](https://www.linkedin.com/in/lhlizdabezt) · [Facebook](https://www.facebook.com/wageseadrake) · [Instagram](https://www.instagram.com/lhlizdabezt) · [YouTube](https://www.youtube.com/@lhlizdabezt) · [TikTok](https://www.tiktok.com/@wageseadrake) · [22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn) · [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) · [+84988114708](tel:+84988114708)
+1. Start with the channel assumptions in the project report.
+2. Compare the impulse and frequency responses in Figures 3 and 4. Then review the transmitted and received spectra in Figures 5 and 7.
+3. Trace the path-loss terms in the link-budget example before comparing received power across scenarios.
+4. For executable MATLAB examples, open the [companion wireless laboratory](https://github.com/lhlizdabezt/ThucHanhTruyenThongKhongDay). This archive preserves the submitted reports. The original project scripts are separate.
+
+## Downloads
+
+The [latest release](https://github.com/lhlizdabezt/TruyenThongKhongDay/releases/latest) includes both reports and the extracted channel-response figures.
+
+[Luong Hai Long](https://github.com/lhlizdabezt) · [LinkedIn](https://www.linkedin.com/in/lhlizdabezt)
